@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Vinaya Mali | ML Developer</title>
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+
+<style>
+
+body{
+    background-color:#121212;
+    color:white;
+    font-family:'Segoe UI',sans-serif;
+    scroll-behavior:smooth;
+}
+
+/* NAVBAR */
+.navbar{
+    background:#1e1e2f;
+}
+
+.navbar-brand{
+    color:#ff6b81 !important;
+    font-weight:600;
+}
+
+/* HERO */
+.hero{
+    padding:120px 0;
+    text-align:center;
+}
+
+.profile-img{
+    width:170px;
+    height:170px;
+    border-radius:50%;
+    object-fit:cover;
+    border:4px solid #ff6b81;
+    margin-bottom:20px;
+}
+
+.highlight{
+    color:#ff6b81;
+}
+
+/* BUTTONS */
+.btn-accent{
+    background:#ff6b81;
+    border:none;
+    border-radius:30px;
+    padding:10px 25px;
+    transition:0.3s ease;
+}
+
+.btn-accent:hover{
+    background:#ff4d6d;
+    transform:translateY(-3px);
+}
+
+.btn-dark-custom{
+    background:#22c55e;
+    border-radius:30px;
+}
+
+.btn-dark-custom:hover{
+    background:#8b5cf6
+;
+}
+
+/* SECTION */
+.section{
+    padding:90px 0;
+}
+
+.section-title{
+    text-align:center;
+    color:#ff6b81;
+    margin-bottom:50px;
+}
+
+/* SKILLS */
+.skills-container{
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:25px;
+}
+
+.skill-btn{
+    background:transparent;
+    color:white;
+    border:2px solid #ff6b81;
+    padding:12px 30px;
+    border-radius:50px;
+    font-size:16px;
+    transition: all 0.4s ease;
+    cursor:pointer;
+}
+
+.skill-btn:hover{
+    transform:translateY(-5px);
+}
+
+.skill-btn.active{
+    background:#ff6b81;
+    transform:translateY(-15px) scale(1.08);
+    box-shadow:0 15px 35px rgba(255,107,129,0.4);
+}
+
+/* PROJECT CARDS */
+.card-custom{
+    background:#1e1e2f;
+    border-radius:20px;
+    padding:25px;
+    transition:0.4s ease;
+    height:100%;
+}
+
+.card-custom:hover{
+    transform:translateY(-10px);
+    box-shadow:0 10px 30px rgba(255,107,129,0.3);
+}
+
+/* FOOTER */
+.footer{
+    background:#1e1e2f;
+    text-align:center;
+    padding:20px;
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+<div class="container">
+<a class="navbar-brand" href="#">Vinaya Mali</a>
+<button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#navMenu">
+<span class="navbar-toggler-icon"></span>
+</button>
+<div class="collapse navbar-collapse" id="navMenu">
+<ul class="navbar-nav ms-auto">
+<li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+<li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
+<li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
+<li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+</ul>
+</div>
+</div>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+<div class="container">
+<img src="photo.png" class="profile-img">
+<h1>Hi, I'm <span class="highlight">Vinaya</span></h1>
+<p class="lead">Machine Learning Developer | Python | Flask | AI Systems</p>
+
+<div class="mt-4">
+<a href="https://www.linkedin.com/in/vinaya-mali-42362428b" target="_blank" class="btn btn-accent m-2">
+<i class="fab fa-linkedin"></i> LinkedIn
+</a>
+
+<a href="https://github.com/VINAYA-MALI" target="_blank" class="btn btn-dark-custom m-2">
+<i class="fab fa-github"></i> GitHub
+</a>
+
+<a href="Resume___Vinaya___Mali (final).pdf" target="_blank" class="btn btn-accent m-2">
+<i class="fas fa-download"></i> Resume
+</a>
+</div>
+</div>
+</section>
+
+<!-- ABOUT -->
+<section id="about" class="section text-center">
+<div class="container">
+<h2 class="section-title">About Me</h2>
+<p class="lead">
+Computer Science graduate passionate about Machine Learning and AI application development.
+I build real-world ML models and deploy Flask-based intelligent systems.
+</p>
+</div>
+</section>
+
+<!-- SKILLS -->
+<section id="skills" class="section">
+<div class="container">
+<h2 class="section-title">Technical Skills</h2>
+
+<div class="skills-container">
+<button class="skill-btn" onclick="activateSkill(this)">Python</button>
+<button class="skill-btn" onclick="activateSkill(this)">Machine Learning</button>
+<button class="skill-btn" onclick="activateSkill(this)">Flask</button>
+<button class="skill-btn" onclick="activateSkill(this)">Scikit-learn</button>
+<button class="skill-btn" onclick="activateSkill(this)">MySQL</button>
+<button class="skill-btn" onclick="activateSkill(this)">Git</button>
+<button class="skill-btn" onclick="activateSkill(this)">Bootstrap</button>
+</div>
+
+</div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects" class="section">
+<div class="container">
+<h2 class="section-title">Projects</h2>
+
+<div class="row g-4">
+
+<div class="col-md-4">
+<div class="card-custom">
+<h5>House Price Prediction</h5>
+<p>ML regression model deployed with Flask for real-time house price prediction.</p>
+<a href="https://vinayamali2003.pythonanywhere.com/" target="_blank" class="btn btn-accent">Live Demo</a>
+</div>
+</div>
+
+<div class="col-md-4">
+<div class="card-custom">
+<h5>Crop Recommendation System</h5>
+<p>ML system recommending crops based on soil and environmental data.</p>
+<a href="https://21031036vinaya19.pythonanywhere.com/" target="_blank" class="btn btn-accent">Live Demo</a>
+</div>
+</div>
+
+<div class="col-md-4">
+<div class="card-custom">
+<h5>AI Playlist Generator</h5>
+<p>Generative AI application creating personalized music playlists.</p>
+<a href="https://vinayamali19.pythonanywhere.com/" target="_blank" class="btn btn-accent">Live Demo</a>
+</div>
+</div>
+
+</div>
+</div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="section text-center">
+<div class="container">
+<h2 class="section-title">Contact</h2>
+<p>Email: malivianya@gmail.com</p>
+<p>Phone: +91-7972892939</p>
+<p>Location: Miraj, Maharashtra</p>
+</div>
+</section>
+
+<!-- FOOTER -->
+<div class="footer">
+<p>© 2026 Vinaya Mali | Portfolio</p>
+</div>
+
+<script>
+function activateSkill(element){
+    const buttons = document.querySelectorAll('.skill-btn');
+    buttons.forEach(btn => btn.classList.remove('active'));
+    element.classList.add('active');
+}
+</script>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
+
